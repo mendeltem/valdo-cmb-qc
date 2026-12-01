@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>VALDO microbleed QC</title>
+<title>VALDO microbleed QC</title><link rel="icon" href="data:,">
 <meta name="description" content="Quality control of automatic cerebral microbleed detection on VALDO 2021 Task 2: findings check, slice viewer, pipeline and walk-through.">
 <style>
 :root{--bg:#0f1216;--panel:#181c22;--line:#2d333d;--text:#e8eaee;--muted:#9aa1ad;--a1:#E8178A;--a2:#5b8def;--a3:#3BB273;--a4:#F4D03F;--a5:#8f6bff;--a6:#e0864a}
@@ -36,6 +36,9 @@ footer a,.lead a{color:#8fb3ff}
  <a class="tile" href="qc/" style="--c:var(--a3)"><span class="k">QUALITY CONTROL</span><h3>Slice viewer</h3>
   <p>Two large axial images per case, reference on the left, the stage-1 U-Net on the right (two-seed ensemble with the CSF rule, without
   stage 2) coloured by verdict: green detected, yellow false alarm, red missed. Mouse wheel = slice, lossless PNG images.</p></a>
+ <a class="tile" href="methods.html" style="--c:#2E86AB"><span class="k">METHOD QC</span><h3>Three detectors compared <span class="new">NEW</span></h3>
+  <p>Found, missed and false microbleeds per size class (&lt;2, 2-5, &gt;5 mm) and Dice against volume for stage 1, stage 1 with the CSF rule and the
+  two-stage detector; filter by method, size and site, click a bar or point to open each lesion's slices with the outlines.</p></a>
 </div>
 
 <h2>HOW IT WORKS</h2>

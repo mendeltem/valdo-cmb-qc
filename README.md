@@ -12,6 +12,10 @@ The menu opens every page. The two pages for checking the results:
 
 More pages:
 
+**Method QC, three detectors compared: https://mendeltem.github.io/valdo-cmb-qc/methods.html** -- found, missed and false microbleeds per size class
+(<2, 2-5, >5 mm) and Dice against volume for stage 1, stage 1 with the CSF rule and the two-stage detector; filter by method, size and site;
+a click on a bar or point lists the lesions, a click on a lesion opens its slices with the outlines (key O). Data and pictures: `code/build_methods_qc.py`.
+
 **How the pipeline works, step by step: https://mendeltem.github.io/valdo-cmb-qc/architecture.html** -- from the T2* volume to the list of microbleeds,
 with the network diagram and what each design decision was worth.
 
